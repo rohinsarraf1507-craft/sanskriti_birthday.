@@ -1,0 +1,295 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0d0d0f">
+
+    <title>Happy Birthday Sanskriti ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Floating Background -->
+    <div class="hearts" id="hearts"></div>
+
+    <!-- Background Music -->
+    <audio id="birthdayMusic" loop>
+        <source src="music.mp3.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Button -->
+    <audio id="birthdayMusic" autoplay loop playsinline>
+    <source src="music.mp3.mp3" type="audio/mpeg">
+    </audio>    
+
+
+    <!-- 1. Welcome Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="small-text">
+                A SPECIAL DAY FOR A SPECIAL SOUL
+            </p>
+
+            <div class="gold-star">✦ ✧ ✦</div>
+
+            <h1>Celebrating my 19th b'day !</h1>
+
+            <h2>Sanskriti ❤️</h2>
+
+            <div class="gold-line"></div>
+
+            <p class="hero-message">
+                Today is all about celebrating YOU.
+                Your smile, your dreams and your beautiful journey.
+                May your life always shine with happiness and love.
+            </p>
+
+            <button class="main-btn" onclick="openSurprise()">
+                Open Your Surprise 🎁
+            </button>
+
+            <p class="hero-bottom">
+                MADE WITH LOVE • JUST FOR YOU
+            </p>
+
+        </div>
+
+        <div class="scroll-text">
+            Scroll Down ↓
+        </div>
+
+    </section>
+
+
+    <!-- 2. Birthday Invitation Details -->
+    <section class="invitation-section" id="invitation">
+
+        <div class="invitation-card">
+
+            <p class="section-label">
+                A NIGHT OF SPARKLE • LAUGHTER • MEMORIES
+            </p>
+
+            <h2 class="invitation-heading">
+                You're Invited
+            </h2>
+
+            <h3 class="invitation-name">
+                in 19th Birthday !
+            </h3>
+
+            <div class="gold-line"></div>
+
+            <p class="invitation-intro">
+                Some moments become memories, and some celebrations
+                become unforgettable.
+
+                I'd love for you to be part of my special day.
+                Come celebrate, laugh, and make beautiful memories with me!
+            </p>
+
+
+            <!-- Event Details -->
+            <div class="details">
+
+                <div class="detail">
+                    <div class="detail-label">DATE</div>
+                    <div class="detail-value">
+                        Wednesday<br>
+                        09 December 2026
+                    </div>
+                </div>
+
+                <div class="detail">
+                    <div class="detail-label">TIME</div>
+                    <div class="detail-value">
+                        7:00 PM<br>
+                        Onwards
+                    </div>
+                </div>
+
+                <div class="detail address">
+                    <div class="detail-label">VENUE</div>
+                    <div class="detail-value">
+                        Dream Valley Enchante<br>
+                        H-6, 1804
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Countdown -->
+            <p class="section-label countdown-heading">
+                THE CELEBRATION BEGINS IN
+            </p>
+
+            <div class="countdown" id="countdown">
+
+                <div class="timebox">
+                    <strong id="days">--</strong>
+                    <span>Days</span>
+                </div>
+
+                <div class="timebox">
+                    <strong id="hours">--</strong>
+                    <span>Hours</span>
+                </div>
+
+                <div class="timebox">
+                    <strong id="minutes">--</strong>
+                    <span>Minutes</span>
+                </div>
+
+                <div class="timebox">
+                    <strong id="seconds">--</strong>
+                    <span>Seconds</span>
+                </div>
+
+            </div>
+
+            <p id="countdownMessage" class="countdown-message">
+                Get ready for a beautiful celebration! ✨
+            </p>
+
+
+            <!-- Invitation Buttons -->
+            <div class="invitation-actions">
+
+                <a
+                    class="gold-btn"
+                    href="https://wa.me/918235800924?text=Hi%20Sanskriti!%20I%20would%20love%20to%20attend%20your%20birthday%20celebration%20on%209%20December%202026%20at%207%3A00%20PM.%20See%20you%20there!%20%F0%9F%8E%89"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Yes, I'll be there ✨
+                </a>
+
+                <a
+                    class="outline-btn"
+                    href="https://www.google.com/maps/search/?api=1&query=Dream%20Valley%20Enchante%20H-6%201804"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    📍 Open Google Maps
+                </a>
+
+                <button
+                    class="outline-btn"
+                    id="copyBtn"
+                    onclick="copyInvitation()">
+                    Copy Invitation
+                </button>
+
+            </div>
+
+            <p class="invitation-note">
+                Your presence is the best present. ❤️
+            </p>
+
+            <div class="gold-line"></div>
+
+            <p class="invitation-footer">
+                WITH LOVE, SANSKRITI ♡
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- 3. Birthday Message -->
+    <section class="message-section" id="message">
+
+        <p class="section-label">
+            A LITTLE MESSAGE FOR YOU
+        </p>
+
+        <h2>Dear Sanskriti 💌</h2>
+
+        <div class="message-card">
+
+            <p>
+                You are cordially invited to my birthday celebration! 🎂
+               
+            </p>
+
+            <p>
+                 It would be a pleasure to have you join me on my special day. 
+                 Your presence will make the celebration even more memorable.
+            </p>
+
+            <p class="signature">
+                Looking forward to celebrating with you! ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- 4. Photo Gallery -->
+    <section class="gallery-section" id="gallery">
+    <p class="section-label">YOUR BEAUTIFUL MEMORIES</p>
+    <h2>One Picture, A Thousand Memories ✨</h2>
+
+    <div class="single-gallery">
+        <div class="single-photo">
+            <img src=sanskriti.jpg alt="Sanskriti's Beautiful Memory">
+            <div class="photo-caption">Beautiful, Just Like You ❤️</div>
+        </div>
+    </div>
+    </section>
+
+    <!--5. Final Surprise -->
+    <section class="final-section" id="final">
+
+        <p class="section-label">
+            A LITTLE MAGIC FOR YOU
+        </p>
+
+        <h2>One Last Thing, Sanskriti ❤️</h2>
+
+        <p>
+            This is your reminder that you deserve
+            all the happiness in the world.
+            Keep smiling and keep shining!
+        </p>
+
+        <button class="main-btn" onclick="finalSurprise()">
+            Click for Magic ✨
+        </button>
+
+        <h1 id="finalMessage"></h1>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>Made with ❤️ specially for Sanskriti</p>
+
+        <p>Keep shining, Birthday Girl! 🌸</p>
+
+        <p class="footer-small">
+            BLACK & GOLD • A LITTLE GLAMOUR, A LOT OF LOVE
+        </p>
+
+    </footer>
+
+
+    <!-- Toast Message -->
+    <div id="toast" role="status"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
